@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-2 papers accepted at [MICAD 2026](https://www.micad.org/).
+1 paper accepted at [MICAD 2026](https://www.micad.org/). Congrats to Rishabh!
